@@ -1,73 +1,41 @@
-# React + TypeScript + Vite
+# Portfólio - Lucas Bombilio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este é o meu portfólio pessoal construído com foco em demonstrar as minhas habilidades como Desenvolvedor Full Stack, utilizando tecnologias modernas tanto no Front-End quanto no Back-End.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Front-End:** React, TypeScript, HTML5, CSS3 (Vanilla CSS com Glassmorphism)
+- **Back-End & APIs:** Consumo de APIs REST (Axios) + (Conhecimentos em C#, ASP.NET Core, Entity Framework Core)
+- **Testes & Qualidade:** Vitest, React Testing Library, ESLint, Prettier
+- **Build & Automação:** Vite, GitHub Actions (CI/CD para GitHub Pages)
+- **Deploy:** Hospedado no GitHub Pages
 
-## React Compiler
+## 📦 Como Rodar Localmente
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Certifique-se de ter o [Node.js](https://nodejs.org/) instalado em sua máquina.
 
-## Expanding the ESLint configuration
+1. **Clone o repositório**
+   ```bash
+   git clone https://github.com/Lucasbomgon/CV-LucasBombilio.git
+   cd CV-LucasBombilio
+   ```
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+2. **Instale as dependências**
+   ```bash
+   npm install
+   ```
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+3. **Inicie o servidor de desenvolvimento**
+   ```bash
+   npm run dev
+   ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+4. **Rodar os testes unitários**
+   ```bash
+   npm run test
+   ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📬 Contato
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **LinkedIn:** [linkedin.com/in/lucasbombilio](https://linkedin.com/in/lucasbombilio)
+- **E-mail:** [lucas.bom.gon2132@gmail.com](mailto:lucas.bom.gon2132@gmail.com)
